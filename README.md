@@ -40,6 +40,12 @@
 
 # Animated Java DF
 
+> [!WARNING]
+> **Animated Java DF is deprecated.**
+>
+> Use [Animated DiamondFire](https://github.com/NineOfGaming/Animated-DiamondFire), its replacement.  
+> It adds DiamondFire export support to the official Animated Java as a separate Blockbench plugin.
+
 ### About this fork (`animated-java-df`)
 
 This repository is a fork of Animated Java with support for exporting projects to **DiamondFire**.
